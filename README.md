@@ -26,9 +26,10 @@ At **Activate Your Voice**, teams had 24 hours to turn a voice AI idea into a wo
 
 | Where I use it | Tools |
 | --- | --- |
-| Applications & APIs | Python, TypeScript, JavaScript, Go, React, Vite, FastAPI |
-| Voice & agents | LiveKit, ElevenLabs, Mistral, OpenAI, MCP, Web Speech API |
+| Applications & APIs | TypeScript, JavaScript, React, FastAPI |
+| Voice agents | Cognigy, LiveKit, ElevenLabs, Web Speech API |
+| AI models & integrations | Mistral, OpenAI, MCP, research APIs |
 | Documents & retrieval | Docling, RapidOCR, Tesseract, PostgreSQL, retrieval-augmented generation |
-| Infrastructure & delivery | Docker, Google Cloud Run, Supabase, GitHub |
+| Infrastructure & delivery | AWS Lambda, Docker, Google Cloud Run, Supabase, GitHub |
 
 Follow my work on [LinkedIn](https://www.linkedin.com/in/jermiah-jerome/), [Instagram](https://www.instagram.com/voices_of_jerry/) and [X](https://x.com/jermiahjerome22), or visit [my website](https://www.jermiahjerome.com/).
