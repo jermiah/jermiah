@@ -24,12 +24,15 @@ At **Activate Your Voice**, teams had 24 hours to turn a voice AI idea into a wo
 
 ## My working stack
 
+I specialize in cloud engineering and hold an AWS certification. I work across AWS and Azure and have built with Microsoft Foundry and Google Vertex AI.
+
 | Where I use it | Tools |
 | --- | --- |
 | Applications & APIs | TypeScript, JavaScript, React, FastAPI |
 | Voice agents | Cognigy, LiveKit, ElevenLabs, Web Speech API |
 | AI models & integrations | Mistral, OpenAI, MCP, research APIs |
-| Documents & retrieval | Docling, RapidOCR, Tesseract, PostgreSQL, retrieval-augmented generation |
-| Infrastructure & delivery | AWS Lambda, Docker, Google Cloud Run, Supabase, GitHub |
+| Documents & retrieval | Docling, RapidOCR, Tesseract, retrieval-augmented generation |
+| Databases | MongoDB, PostgreSQL, Supabase |
+| Infrastructure & delivery | AWS Lambda, Docker, Google Cloud Run, GitHub |
 
 Follow my work on [LinkedIn](https://www.linkedin.com/in/jermiah-jerome/), [Instagram](https://www.instagram.com/voices_of_jerry/) and [X](https://x.com/jermiahjerome22), or visit [my website](https://www.jermiahjerome.com/).
