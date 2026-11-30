@@ -2,15 +2,6 @@
 
 I'm Jermiah. I build AI agents, design voice interfaces, and host events. I like following one problem all the way through, from a conversation with a business team to a working prototype and a demo people can try.
 
-## What that looks like in code
-
-| Project | What you can explore |
-| --- | --- |
-| [EcoCare](https://github.com/jermiah/yosoup) | A voice interface for blind and visually impaired users. Users can send WhatsApp messages and read email by voice. Fall detection can trigger an emergency alert. Built with LiveKit, Mistral, ElevenLabs and MCP. |
-| [Document parsing and chunking](https://github.com/jermiah/document-parsing-and-chunking) | Two ways to break a PDF into searchable passages. Compare the results side by side and trace a passage, caption or table back to the source. |
-| [Cogniscope](https://github.com/jermiah/Cogniscope) | A way to compare models on the same image, video, spreadsheet or text task and see what each run costs in tokens, time and money. |
-| [Cerebras Compute Paris](https://github.com/jermiah/cerebras-compute) | Software for the event desk. A checked-in guest can claim compute credits, and a coordinator can resolve a missing registration while the guest is still there. |
-
 ## Enterprise AI, strategy & go-to-market
 
 My AI strategy work starts with three questions. Which workflow is worth changing? Who owns it? How will we tell whether the change helped? Those questions shape an enterprise AI transformation plan, from the tools an agent can call to the point where a person takes over.
