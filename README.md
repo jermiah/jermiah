@@ -6,6 +6,8 @@ I'm Jermiah. I build AI agents, design voice interfaces, and host events. I like
 
 **Also worth exploring**
 
+- **CallAble** can place a phone call on your behalf or interpret a conversation live. You approve each step. I built it with Alex Beverage, Sundaravel Selvaraj and Thamimul Ansari at DevDay Exchange in Paris. [Join the CallAble waitlist](https://www.callableai.app/).
+- **EcoCare** is a voice assistant for people who are blind or visually impaired. You can ask it to read an email or send a WhatsApp message hands-free. [Explore EcoCare](https://github.com/jermiah/yosoup).
 - **LearnAura** explores how a student experiences a lesson. A voice-based self-assessment gives the student a say alongside observations from parents and teachers. [Explore LearnAura](https://github.com/jermiah/auralearn).
 - **The Sign** is a hackathon prototype for coding through fingerspelling. Hold a hand sign up to the webcam, spell a word, and send it to the AI chat. [Try the project](https://github.com/jermiah/thesign#quick-start).
 - **Cogniscope** puts AI models side by side on the same task. You can compare their transcriptions of a clip and see how long each model took and what it cost. [Explore Cogniscope](https://github.com/jermiah/Cogniscope).
@@ -16,9 +18,9 @@ My AI strategy work starts with three questions. Which workflow is worth changin
 
 For go-to-market (GTM), I like to put a working demo in front of the people who would use it. Hearing someone describe the product back to me tells me what I need to build next and what I need to explain more clearly.
 
-## Hosting & communication
+## Events I’ve co-hosted in Paris
 
-One of my favorite places to build is the event desk. At a busy meetup, a guest might ask, “I checked in. How do I get my compute credits?” The Cerebras Paris portal gives them a way to claim those credits and gives the host a way to help when a name is missing. It's where my work on events, communication and software comes together. [Explore the attendee and host workflows](https://github.com/jermiah/cerebras-compute#attendee-flow).
+At **Activate Your Voice**, teams had 24 hours to turn a voice AI idea into a working demo. At **AI Co-Founder Matching**, the goal was to meet someone to build with. I also co-hosted **AI for the Planet Demo Night**, where teams showed how they were applying AI to climate problems. [Browse my events](https://www.jermiahjerome.com/events/).
 
 ## My working stack
 
@@ -28,3 +30,5 @@ One of my favorite places to build is the event desk. At a busy meetup, a guest 
 | Voice & agents | LiveKit, ElevenLabs, Mistral, OpenAI, MCP, Web Speech API |
 | Documents & retrieval | Docling, RapidOCR, Tesseract, PostgreSQL, retrieval-augmented generation |
 | Infrastructure & delivery | Docker, Google Cloud Run, Supabase, GitHub |
+
+Follow my work on [LinkedIn](https://www.linkedin.com/in/jermiah-jerome/), [Instagram](https://www.instagram.com/voices_of_jerry/) and [X](https://x.com/jermiahjerome22), or visit [my website](https://www.jermiahjerome.com/).
