@@ -2,6 +2,14 @@
 
 I'm Jermiah. I build AI agents, design voice interfaces, and host events. I like following one problem all the way through, from a conversation with a business team to a working prototype and a demo people can try.
 
+**Start with KidShield.** When a child receives a suspicious message, this prototype looks at the text and images together. It can give a parent a heads-up and explain to the child, in age-appropriate language, what to do next. [Explore KidShield](https://github.com/jermiah/kidshield_app).
+
+**Also worth exploring**
+
+- **LearnAura** explores how a student experiences a lesson. A voice-based self-assessment gives the student a say alongside observations from parents and teachers. [Explore LearnAura](https://github.com/jermiah/auralearn).
+- **The Sign** is a hackathon prototype for coding through fingerspelling. Hold a hand sign up to the webcam, spell a word, and send it to the AI chat. [Try the project](https://github.com/jermiah/thesign#quick-start).
+- **Cogniscope** puts AI models side by side on the same task. You can compare their transcriptions of a clip and see how long each model took and what it cost. [Explore Cogniscope](https://github.com/jermiah/Cogniscope).
+
 ## Enterprise AI, strategy & go-to-market
 
 My AI strategy work starts with three questions. Which workflow is worth changing? Who owns it? How will we tell whether the change helped? Those questions shape an enterprise AI transformation plan, from the tools an agent can call to the point where a person takes over.
